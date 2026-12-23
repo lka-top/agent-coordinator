@@ -1,0 +1,38 @@
+# 账号槽位示例。复制到用户目录下的 .agent-coordinator/accounts.yaml 后再修改。
+# 所有槽位默认关闭。只启用用户已授权且本机身份已核实的槽位。
+# 不填写密码、Token、Cookie、邮箱、真实账号 ID、订阅或额度快照。
+version: 1
+max_parallel: 2  # 本地并发上限，仍受用户授权和实际可用槽位限制
+slots:
+  - id: codex-a
+    enabled: false
+    channel: codex
+    codex_home: "~/.codex"
+    models: [general, advanced]
+  - id: codex-b
+    enabled: false
+    channel: codex
+    codex_home: "~/.codex-2"
+    models: [general, advanced]
+  - id: codex-c
+    enabled: false
+    channel: codex
+    codex_home: "~/.codex-3"
+    models: [general]
+  - id: codex-d
+    enabled: false
+    channel: codex
+    codex_home: "~/.codex-4"
+    models: [advanced]
+  - id: codex-e
+    enabled: false
+    channel: codex
+    codex_home: "~/.codex-5"
+    models: [general, advanced]
+
+  # 可选的其他渠道。仅在启动器能明确匹配对应身份时启用。
+  - id: gemini-ui
+    enabled: false
+    channel: gemini
+    profile: "REPLACE_WITH_LOCAL_PROFILE_ALIAS"
+    models: [visual]

@@ -1,0 +1,11 @@
+{
+  "name": "quota-check",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test check.test.cjs"
+  },
+  "dependencies": {
+    "yaml": "2.9.0"
+  }
+}
